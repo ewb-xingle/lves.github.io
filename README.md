@@ -10,7 +10,7 @@
 6. [iOS逆向实战(微信自动抢红包下)](blog/iOS逆向实战(微信自动抢红包下))
 7. [39惠-免费领取淘宝天猫优惠券-上线了](blog/39惠-免费领取淘宝天猫优惠券-上线了)
 8. [程序员必须了解的Google搜索技巧](blog/程序员必须了解的Google搜索技巧)
-9. [TradeUp](https://www-callback-ewb.uat.tradeup.com/partner/tradeup)
+9. [TradeUp](https://www-callback-ewb.uat.tradeup.com/partner/tradeup?age=13)
 
 
 
